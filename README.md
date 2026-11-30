@@ -50,24 +50,25 @@
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
-- URL ที่ลองเปิด: `...`
-- รหัสสถานะที่ได้: **...**
-- ความหมาย: ...
+- URL ที่ลองเปิด: `
+https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4IUPulYgPZZ_yV3c0n9gxK&ip=18.22.88.28&id=o-AFHG9A5oBLb0Hv7cwa4CgEGIwtfCLGFStZ3kHSjn9mroO&itag=18&source=youtube&requiressl=yes&mh=X6&mm=893%2C52379%2C73188&mn=JLBTi%2CJCmO5%2C1cjg6&ms=JLBTi%2CJCmO5%2C1cjg6&mv=o&mvi=1&pl=59&initcwndbps=6042742&siu=1&spc=JuOikABI-v16DZemtu1fPcDu6IKt-wqE6fPWYHrGDIdE&vprv=1&svpuc=1&mime=video%2Fmp4&ns=7TAHoTVY2WaOlhSoNx6U74e5&cnr=59&ratebypass=yes&dur=70672657&lmt=7111729790844350&mt=6955981650&fvip=3&c=WEB&txp=6042742&n=ftytWTfQFzJ8SZT_&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a`
+- รหัสสถานะที่ได้: **403 Forbidden**
+- ความหมาย: เว็บบราวเชอร์มีปัญหาหรือไม่มีเว็บนี้อยู่จริง
 
 ### 1.3 ปุ่ม "ยืนยันคำสั่งซื้อ" ควรใช้เมท็อดใด
 
-**คำตอบ:** ...
+**คำตอบ:** post
 
-**เหตุผล:** ...
+**เหตุผล:** ส่งข้อมูลคำสั่งซื้อใหม่ไป เพื่อบันทึกคำสั่งซื้อ
 
 ### 1.4 จัดงาน 4 อย่างเข้าสถาปัตยกรรม 3 ชั้น
 
 | งาน | ชั้น (นำเสนอ / ประมวลผล / ข้อมูล) | เหตุผลสั้น ๆ |
 |-----|-----------------------------------|--------------|
-| แสดงรูปสินค้า          | ... | ... |
-| คำนวณค่าจัดส่ง         | ... | ... |
-| เก็บประวัติการสั่งซื้อ | ... | ... |
-| ตรวจสต็อก              | ... | ... |
+| แสดงรูปสินค้า          | นำเสนอ | ให้ลูกค้าเห็น|
+| คำนวณค่าจัดส่ง         | ประมวลผล |ให้เห็นจำนวนจริง |
+| เก็บประวัติการสั่งซื้อ       | ข้อมูล | เก็บข้อมูลการซื้อไว้|
+| ตรวจสต็อก              | ประมวลผล | เช็คสินค้าว่าพอมั้ย|
 
 ---
 
@@ -81,12 +82,12 @@
 
 | งาน | ฝั่งลูกข่าย | ฝั่งแม่ข่าย | หมายเหตุ |
 |-----|:-----------:|:-----------:|----------|
-| ตรวจรูปแบบอีเมล         |   |   |   |
-| คำนวณยอดชำระ            |   |   |   |
-| ตรวจสต็อก               |   |   |   |
-| แสดงเมนูแบบเลื่อน       |   |   |   |
-| ตรวจสิทธิ์พนักงาน       |   |   |   |
-| เตือนเมื่อช่องว่าง      |   |   |   |
+| ตรวจรูปแบบอีเมล         |  / |   |   |
+| คำนวณยอดชำระ            |   |  /  |   |
+| ตรวจสต็อก               |   |  /  |   |
+| แสดงเมนูแบบเลื่อน       |  /  |   |   |
+| ตรวจสิทธิ์พนักงาน       |   | /  |   |
+| เตือนเมื่อช่องว่าง      |   |  / |   |
 
 <!-- ใส่เครื่องหมาย ✓ ในช่องที่เลือก ถ้าต้องทำทั้งสองฝั่ง ให้ติ๊กทั้งสองช่องและอธิบายในหมายเหตุ -->
 

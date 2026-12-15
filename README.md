@@ -135,18 +135,25 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/Saifonk68/itm231-lab01>
-- **จำนวน commit:** ...
+- **จำนวน commit:** 14
 
 ผลจาก `git log --oneline`:
 
-```text
-วางผลลัพธ์ที่นี่
-```
+225465c (HEAD -> main) 64
+082b9f8 5.3
+b7faa26 shop new
+2267b5a 5.2
+659a15a ai
+4eccb0e 3.1jaa
+f445191 Merge branch 'main' of https://github.com/saifonk037/itm231-lab01
+4d97264 shop jaaa
+5c03e29 อัปเดตปัญหา1ชื่อเว็บจ้า
+8efd15d ทำเสร็จแล้วเด้อ
 
 ตรวจตนเองก่อนส่ง:
 
-- [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
-- [ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
+- [ x ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
+- [ x ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
 - [ ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
 - [ ] ไม่มีไฟล์ลับ เช่น `.env`
 

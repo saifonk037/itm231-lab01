@@ -107,14 +107,14 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](images/p3-xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](xampp.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
-| รุ่น PHP (จาก info.php)         | ... |
-| pdo_mysql                        | เปิด / ไม่เปิด |
-| mbstring                         | เปิด / ไม่เปิด |
-| ลบ info.php แล้ว                 | ใช่ / ยัง |
+| รุ่น PHP (จาก info.php)         | 8.2.12|
+| pdo_mysql                        | เปิด |
+| mbstring                         | เปิด |
+| ลบ info.php แล้ว                 | ใช่  |
 
 ### 3.2 ปัญหาที่พบและวิธีแก้ (บันทึกให้พนักงานคนต่อไป)
 
@@ -122,11 +122,11 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 | อาการที่พบ | สาเหตุ | วิธีแก้ | ตรวจผลด้วย |
 |-----------|--------|---------|-----------|
-| ...       | ...    | ...     | ...       |
+| ไม่พบปัญหา | Apache และ MySQL ทำงานปกติ  | ไม่จำเป็นต้องแก้   | เปิด locolhost และทดสอบหน้าเว็บ    |
 
 คำสั่งที่ใช้ตรวจ (ถ้ามี):
 
-```text
+ไม่มี
 วางคำสั่งและผลลัพธ์ที่ได้จาก Command Prompt ที่นี่
 ```
 
@@ -134,7 +134,7 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
+- **ลิงก์ Repository:** <https://github.com/Saifonk68/itm231-lab01>
 - **จำนวน commit:** ...
 
 ผลจาก `git log --oneline`:
@@ -188,4 +188,4 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 | ปัญหา | เครื่องมือ | ใช้ช่วยเรื่องใด | สิ่งที่ตรวจหรือแก้เอง |
 |-------|-----------|----------------|----------------------|
-| ...   | ...       | ...            | ...                  |
+| ไม่เข้าใจการเพิ่มสินค้าแนะนำ   | chat gpt       | ช่วยอธิบายการใช้ตัวแปร PHP       | ตรวจสอบชื่อตัวแปรและการแสดงผล             |

@@ -165,20 +165,26 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 ### 5.2 สินค้าแนะนำที่เพิ่ม
 
 - ตัวแปรที่เพิ่ม: `$featured` และ `$price`
-- ข้อความที่แสดง: ...
+- ข้อความที่แสดง: สินค้าแนะนำ : น้ำส้ม ราคา 35 บาท
 
 ส่วนของโค้ดที่เพิ่ม:
 
 ```php
-// วางเฉพาะส่วนที่เพิ่มหรือแก้ ไม่ต้องวางทั้งไฟล์
+// $freatures = 'น้ำส้ม';
+//    $price = '35บาท';
+//  <h1> 
+//       เปิดกด <?= $shopname ?>
+//    </h1>
+//    <p>Time Now ... <?= $now ?></p>
+//    <p>สินค้าแนะนำ : <?= $freatures ?> ราคา <?= $price ?>
 ```
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](p5-shop.png)
 
-- [ ] View page source แล้วไม่พบโค้ด PHP
-- [ ] commit และ push shop.php ขึ้น Repository แล้ว
+- [ x ] View page source แล้วไม่พบโค้ด PHP
+- [ x ] commit และ push shop.php ขึ้น Repository แล้ว
 
 ---
 
